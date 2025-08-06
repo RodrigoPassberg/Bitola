@@ -12,12 +12,12 @@ const styles = StyleSheet.create({
   },
   title: {
     fontSize: 26,
-    color: "#AA2200",
+    color: "#0059ffff",
     fontWeight: "bold",
   },
   title2: {
     fontSize: 24,
-    color: "#797979ff",
+    color: "#84c7eeff",
     fontWeight: "bold",
   },
   text: {
